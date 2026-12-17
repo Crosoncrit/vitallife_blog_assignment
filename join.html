@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VitalLife Blog | Join the Club</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Header Banner -->
+  <header class="site-header">
+    <h1>🥗 VitalLife Blog</h1>
+    <p class="tagline">Simple Beginner Workouts & Wholesome Everyday Recipes</p>
+    <nav class="main-nav">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="recipes.html">Healthy Recipes</a></li>
+        <li><a href="workouts.html">Beginner Workouts</a></li>
+        <li><a href="join.html" class="active">Join the Club</a></li>
+      </ul>
+    </nav>
+  </header>
+
+<!-- Main Content Area -->
+  <main class="container">
+
+    <h2 class="page-title">Join the VitalLife Wellness Club</h2>
+    <p class="intro">Subscribe to our free Sunday newsletter for beginner meal prep checklists, printable workout trackers, and weekly healthy recipes!</p>
+
+  <!-- Form -->
+    <form class="signup-form" action="#thank-you" method="get">
+
+      <div class="form-group">
+        <label class="field-label" for="name">Your First Name:</label>
+        <input type="text" id="name" name="name" placeholder="e.g., Samira" required>
+      </div>
+
+      <div class="form-group">
+        <label class="field-label" for="email">Email Address:</label>
+        <input type="email" id="email" name="email" placeholder="e.g., samira@example.com" required>
+      </div>
+
+      <div class="form-group">
+        <label class="field-label" for="focus">Primary Wellness Focus:</label>
+        <select id="focus" name="focus">
+          <option>Build a Consistent Workout Habit</option>
+          <option>Learn Quick Healthy Recipes</option>
+          <option>Lose Weight Gradually</option>
+          <option>Boost Daily Energy & Mood</option>
+        </select>
+      </div>
+
+      <fieldset class="form-group">
+        <legend>Current Activity Level:</legend>
+        <div class="option-box">
+          <label><input type="radio" name="activity" value="starting" checked> Just Starting Out (0-1 days/week)</label>
+          <label><input type="radio" name="activity" value="light"> Lightly Active (2-3 days/week)</label>
+          <label><input type="radio" name="activity" value="moderate"> Moderately Active (4+ days/week)</label>
+        </div>
+      </fieldset>
+
+      <fieldset class="form-group">
+        <legend>Fitness & Nutrition Goal Checklist (Select all that apply):</legend>
+        <div class="option-box">
+          <label><input type="checkbox" name="goals" value="water" checked> Drink 8 glasses of water daily</label>
+          <label><input type="checkbox" name="goals" value="steps"> Walk 7,000+ steps a day</label>
+          <label><input type="checkbox" name="goals" value="meals"> Cook 3 homemade meals per week</label>
+          <label><input type="checkbox" name="goals" value="stretch"> Stretch 10 minutes before bed</label>
+        </div>
+      </fieldset>
+
+      <button type="submit" class="btn btn-orange">Subscribe & Get Free Starter Pack</button>
+
+    </form>
+
+  </main>
+
+<!-- Thank-you popup -->
+  <div class="thank-you" id="thank-you">
+    <div class="thank-you-box">
+      <div class="thank-you-icon">🎉</div>
+      <h2>Thank You for Joining!</h2>
+      <p>Welcome to the VitalLife Wellness Club. Your free Starter Pack is on its way to your inbox. Look out for our first Sunday newsletter!</p>
+      <a href="index.html" class="btn btn-green">Back to Home</a>
+      <a href="join.html#" class="btn btn-orange">Close</a>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>© 2026 VitalLife — Personal Fitness & Healthy Recipe Blog | Eat Well, Move Daily 🌿</p>
+  </footer>
+
+</body>
+</html>
